@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Bryan Wen - [Assignment 1](https://www.notion.so/Assignment-1-2f8c2fae2feb80f9a082c2556452b0d8?source=copy_link)
  - Ivan Abogado - [Assignment 1](https://magnificent-thrush-e21.notion.site/Assignment-1-2f8af22aea588057bcb9e835871328a9?source=copy_link)
  - Shouyue(Lucas) Wu - [Assignment 1](https://www.notion.so/Week1-Assignment-2f84eff2790180d9be79ce2e1e0cb38d?source=copy_link)
+ - Ian Askie - [Assignment 1](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/01/30/mlftw-week-1/)
