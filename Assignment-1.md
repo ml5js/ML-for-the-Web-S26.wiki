@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Shouyue(Lucas) Wu - [Assignment 1](https://www.notion.so/Week1-Assignment-2f84eff2790180d9be79ce2e1e0cb38d?source=copy_link)
  - Ian Askie - [Assignment 1](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/01/30/mlftw-week-1/)
  - Jean Jules Irakoze - [Assignment 1](https://www.notion.so/Assignment-1-2f18e46e9fdc811c9d52efb59afbb6b4?source=copy_link)
+ - Michelle Xu - [Assignment 1](https://michellexublog.notion.site/Assignment-1-2f869ee4a82d804e9c1ffaf850eaf602?source=copy_link)
