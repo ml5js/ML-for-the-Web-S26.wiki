@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Bolong Xi - [Assignment 1](https://www.notion.so/2026Spring-2846b4ba3466806aa688ca10bd8528ca?source=copy_link)
  - Julia Qi - [Assignment 1 ](https://www.notion.so/Week-1-2f83423a5af38057bf07d152fbc7f453?source=copy_link)
  - Renna Zhang-[week1](https://hickory-trombone-b22.notion.site/week1-2f81841bc7a18012ae47f531e43a30f9?pvs=74)
+ - Zhaoquan Zheng-[week1](https://www.notion.so/ML-for-the-Web-2f8d452073bc80ba897eef7a8de1d345?source=copy_link)
