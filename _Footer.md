@@ -1,0 +1,1 @@
+Ian Askie - [Assignment 1](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/01/30/mlftw-week-1/)
