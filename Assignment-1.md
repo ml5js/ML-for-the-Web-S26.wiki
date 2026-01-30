@@ -14,3 +14,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Zhaoquan Zheng-[week1](https://www.notion.so/ML-for-the-Web-2f8d452073bc80ba897eef7a8de1d345?source=copy_link)
  - Xueyu Li - [Assignment 1](https://www.notion.so/xueyuli/Week01-Assignment-2f78c08bfd9e808f8a11f52b1ab0aa28)
  - Raven Chen - [Assignment 1](https://www.notion.so/Week1-assignment-2f842ee31e9d80088e1af1044c3cad9c?source=copy_link)
+ - Bryan Wen - [Assignment 1](https://www.notion.so/Assignment-1-2f8c2fae2feb80f9a082c2556452b0d8?source=copy_link)
