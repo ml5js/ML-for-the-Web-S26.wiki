@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Name - [post title](post url)
  - Olivia Qiu - [Assignment 1 ](https://app.milanote.com/1VJKqz1VDVFD7j/week-1?p=cQ9Zu1Y7Kwz)
  - Bolong Xi - [Assignment 1](https://www.notion.so/2026Spring-2846b4ba3466806aa688ca10bd8528ca?source=copy_link)
+ - Julia Qi - [Assignment 1 ](https://www.notion.so/Week-1-2f83423a5af38057bf07d152fbc7f453?source=copy_link)
