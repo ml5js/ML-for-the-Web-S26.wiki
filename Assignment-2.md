@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
  - Bryan Wen - [Assignment 2](https://www.notion.so/Assignment-2-2f8c2fae2feb802d9062f075164cc4b0?source=copy_link), [Snake Game](https://editor.p5js.org/jw7895/sketches/36_k1GjKN)
 - Zhaoquan Zheng - [Assignment 2](https://www.notion.so/Week2-2fbd452073bc8038bae4eb7c94a6d6aa?source=copy_link), [sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/r3YXMRyDQ)
 - Michelle Xu [Assignment 2](https://michellexublog.notion.site/Assignment-2-2ff69ee4a82d803fb537fbb3fe9823d4?source=copy_link), [p5 sketch](https://editor.p5js.org/mx2333/full/3f9C-Us79)
+- Ivan Abogado [Blog](/Assignment-2-2ffaf22aea58802dac6ef55a0a7d2d47?source=copy_link), [sketch](https://editor.p5js.org/giav2030/sketches/vYdRud0Yu)
