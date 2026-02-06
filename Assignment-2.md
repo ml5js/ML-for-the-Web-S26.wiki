@@ -9,4 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
  - Olivia QIu - [Assignment 2](https://app.milanote.com/1VMzV51VDVFD88/week-2?p=cQ9Zu1Y7Kwz)
  - Raven Chen - [Assignment 2-Blog](https://www.notion.so/2fe42ee31e9d8058bab2d6c7d36fdcd3?source=copy_link),[Assignment 2-Sketch](https://editor.p5js.org/Raven2950/sketches/FAbmS_556)
-- Jean Jules Irakoze - [Blog Post] (https://www.notion.so/Assignment-2-2f18e46e9fdc81ff8d5be3cc72e159d9?source=copy_link), [P5JS Sketch](https://editor.p5js.org/mirakozejules/sketches/eMYoLoeaj)
+- Jean Jules Irakoze - [Blog Post](https://www.notion.so/Assignment-2-2f18e46e9fdc81ff8d5be3cc72e159d9?source=copy_link), [P5JS Sketch](https://editor.p5js.org/mirakozejules/sketches/eMYoLoeaj)
