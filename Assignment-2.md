@@ -12,4 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jean Jules Irakoze - [Blog Post](https://www.notion.so/Assignment-2-2f18e46e9fdc81ff8d5be3cc72e159d9?source=copy_link), [P5JS Sketch](https://editor.p5js.org/mirakozejules/sketches/eMYoLoeaj)
 - Renna Zhang- [blog post title](https://hickory-trombone-b22.notion.site/week2-2ff1841bc7a1809b9205cb0a8d9f6752?pvs=74), [p5 sketch title](https://editor.p5js.org/yz10444/sketches/UuxOWKQSJ)
 - Xueyu Li - [Assignment 2](https://www.notion.so/xueyuli/Week02-Assignment-2fa8c08bfd9e803ea0cadb82baf8d4f4),[Sketch](https://editor.p5js.org/Xueyu333/sketches/eQkLHhSP-)
-- Julia Qi - [Assignment 2](https://www.notion.so/xueyuli/Week02-Assignment-2fa8c08bfd9e803ea0cadb82baf8d4f4),[Sketch](https://www.notion.so/Week-2-2f93423a5af380aabfcbee032828c89c?source=copy_link)
+- Julia Qi - [Assignment 2](https://www.notion.so/Week-2-2f93423a5af380aabfcbee032828c89c?source=copy_link),[Sketch](https://www.notion.so/Week-2-2f93423a5af380aabfcbee032828c89c?source=copy_link)](https://editor.p5js.org/JuliaQi/sketches/VLQ-gD89f)
