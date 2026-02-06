@@ -14,3 +14,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Xueyu Li - [Assignment 2](https://www.notion.so/xueyuli/Week02-Assignment-2fa8c08bfd9e803ea0cadb82baf8d4f4),[Sketch](https://editor.p5js.org/Xueyu333/sketches/eQkLHhSP-)
 - Julia Qi - [Assignment 2](https://www.notion.so/Week-2-2f93423a5af380aabfcbee032828c89c?source=copy_link),[Sketch](https://editor.p5js.org/JuliaQi/sketches/VLQ-gD89f)
  - Bryan Wen - [Assignment 2](https://www.notion.so/Assignment-2-2f8c2fae2feb802d9062f075164cc4b0?source=copy_link), [Snake Game](https://editor.p5js.org/jw7895/sketches/36_k1GjKN)
+- Zhaoquan Zheng - [Assignment 2](https://www.notion.so/Week2-2fbd452073bc8038bae4eb7c94a6d6aa?source=copy_link), [sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/r3YXMRyDQ)
