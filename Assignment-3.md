@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Olivia Qiu - [Assignment 3](https://app.milanote.com/1VPdKL1PXN4W8t/week3?p=cQ9Zu1Y7Kwz), [sketch](https://editor.p5js.org/rq2032/sketches/Fc7lMFUfp)
 - Julia Qi - [Assignment 3](https://www.notion.so/Week3-3053423a5af38052ad3ae204bc221e7e?source=copy_link), [sketch](https://editor.p5js.org/JuliaQi/sketches/n6QYahxHi)
 - Jean Jules Irakoze - [Assignment 3](https://www.notion.so/Assignment-3-2f18e46e9fdc8104a39ff5eab542bf10?source=copy_link), [sketch](https://editor.p5js.org/mirakozejules/sketches/DKagBrBt3)
+- Bolong Xi - [Assignment3](https://www.notion.so/2026Spring-2846b4ba3466806aa688ca10bd8528ca?source=copy_link),[sketch](https://editor.p5js.org/bx2255/sketches/P_zd1LPTV)
