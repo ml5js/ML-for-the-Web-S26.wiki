@@ -16,3 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Raven Chen - [Assignment3](https://www.notion.so/Week3-Assignment-30542ee31e9d80d0a905cfb348b743f5?source=copy_link),[sketch](https://editor.p5js.org/Raven2950/sketches/dLnRx163x)
 - Bryan wen - [Assignment 3](https://www.notion.so/Assignment-3-2f8c2fae2feb8094b9bacaeda30a995a?source=copy_link), [Projects](https://www.notion.so/Assignment-3-2f8c2fae2feb8094b9bacaeda30a995a?source=copy_link)
 - Ivan - [Assignment 3](https://www.notion.so/Assignment-3-306af22aea5880c58ebaecec6a1f1fd7?pvs=73)
+- Ian Askie[Assignment](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/02/13/mlftw-week-3/) 
