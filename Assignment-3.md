@@ -13,4 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Xueyu Li - [Assignment3](https://www.notion.so/xueyuli/Assignment-03-2ff8c08bfd9e80a286f7ca46258c78dd),[sketch](https://editor.p5js.org/Xueyu333/sketches/JzSbRSl-V)
 - Renna Zhang - [week3](https://hickory-trombone-b22.notion.site/week3-3061841bc7a180de9337dc8c764017cd), [yawn](https://editor.p5js.org/yz10444/sketches/p9VUB-Txv)
 - Zhaoquan Zheng - [Assignment3](https://www.notion.so/Week3-304d452073bc80a88e10e48cbbbac154?source=copy_link), [sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/3Q1YP17me)
-- Raven Chen - [Assignment3](https://www.notion.so/Week3-Assignment-30542ee31e9d80d0a905cfb348b743f5?source=copy_link)
+- Raven Chen - [Assignment3](https://www.notion.so/Week3-Assignment-30542ee31e9d80d0a905cfb348b743f5?source=copy_link),[sketch](https://editor.p5js.org/Raven2950/sketches/dLnRx163x)
