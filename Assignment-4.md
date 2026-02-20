@@ -11,3 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Raven Chen - [Sketch](https://editor.p5js.org/Raven2950/sketches/CjHUvrKx-),[Assignment 4](https://www.notion.so/Week4-30d42ee31e9d805193b3dd657a9ea7ce?source=copy_link)
 - Julia Qi - [Assignment 4](https://www.notion.so/Week4-30d3423a5af3805d9da9c94ec201b628?source=copy_link), [sketch](https://editor.p5js.org/JuliaQi/sketches/0TxP0IHDW)
 - Xueyu Li - [Assignment 4](https://www.notion.so/xueyuli/Assignment04-30d8c08bfd9e8075b3b2fd0430240b6a), [sketch](https://editor.p5js.org/Xueyu333/sketches/56wpSEdhP)
+- Bryan Wen - [Assignment 4](https://www.notion.so/Assignment-4-30dc2fae2feb80038e38e0e12655594c?source=copy_link), [Project](https://www.notion.so/Assignment-4-30dc2fae2feb80038e38e0e12655594c?source=copy_link)
