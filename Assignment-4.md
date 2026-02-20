@@ -9,4 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Olivia Qiu - [Assignment 4](https://app.milanote.com/1VQAMZ1PjOCUeS/week4?p=cQ9Zu1Y7Kwz), [sketch](https://editor.p5js.org/rq2032/sketches/hHbCMNgnK)
 - Ivan Abogado - [Assignment 4](https://magnificent-thrush-e21.notion.site/Assignment-4-30daf22aea5880579dcaffe92091b768), [sketch](https://editor.p5js.org/giav2030/sketches/KvrbzIJUi)
 - Raven Chen - [Sketch](https://editor.p5js.org/Raven2950/sketches/CjHUvrKx-)
-- Julia Qi - [Assignment 4](https://www.notion.so/Week4-30d3423a5af3805d9da9c94ec201b628?source=copy_link),[sketch](https://editor.p5js.org/JuliaQi/sketches/0TxP0IHDW)
+- Julia Qi - [Assignment 4](https://www.notion.so/Week4-30d3423a5af3805d9da9c94ec201b628?source=copy_link), [sketch](https://editor.p5js.org/JuliaQi/sketches/0TxP0IHDW)
