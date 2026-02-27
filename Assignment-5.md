@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Bryan Wen - [Assignment 5](https://www.notion.so/Assignment-5-314c2fae2feb80d0a1dbc6bead542d11?source=copy_link), [sketch](https://www.notion.so/Assignment-5-314c2fae2feb80d0a1dbc6bead542d11?source=copy_link)
 
 - Jean Jules Irakoze - [Assignment 5](https://www.notion.so/Assignment-5-2f18e46e9fdc81598dbfdb190a683e6d?source=copy_link), [Sketch](https://editor.p5js.org/mirakozejules/sketches/4BvpY-r-U)
+- Zhaoquan Zheng - [Assignment 5](https://www.notion.so/Week5-310d452073bc8095b901c4e354f7dab8?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/wXlq0S5Hf)
