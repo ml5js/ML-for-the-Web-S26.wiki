@@ -13,3 +13,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Jean Jules Irakoze - [Assignment 5](https://www.notion.so/Assignment-5-2f18e46e9fdc81598dbfdb190a683e6d?source=copy_link), [Sketch](https://editor.p5js.org/mirakozejules/sketches/4BvpY-r-U)
 - Zhaoquan Zheng - [Assignment 5](https://www.notion.so/Week5-310d452073bc8095b901c4e354f7dab8?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/wXlq0S5Hf)
+- Julia Qi - [Assignment 5](https://www.notion.so/Week5-3143423a5af380ff9851c5ce8e75640c?source=copy_link), [sketch](https://editor.p5js.org/JuliaQi/sketches/EFze1ASWm)
