@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - [Oliva Qiu](https://app.milanote.com/1VW7o11PjOCUfx/week6?p=cQ9Zu1Y7Kwz), [Sktech1](https://editor.p5js.org/rq2032/sketches/Irzwjjkq-),[Sketch2](https://editor.p5js.org/rq2032/sketches/Bd4LqdzV8),[Sketch3](https://editor.p5js.org/rq2032/sketches/PDWSgkYFm)
 - Raven Chen - [sketch](https://editor.p5js.org/Raven2950/sketches/Ub0w5TWTr)
+- Bryan Wen - [RPS](https://www.notion.so/Assignment-6-31bc2fae2feb801d9911fae2a81c9c3f?source=copy_link)
