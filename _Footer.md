@@ -1,1 +1,0 @@
-Ian - [Blog](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/03/06/week-6/), [p5](https://editor.p5js.org/ian5212/sketches/xAIdXOMSw)
