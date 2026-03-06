@@ -13,4 +13,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Ian - [Blog](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/03/06/week-6/), [p5](https://editor.p5js.org/ian5212/sketches/xAIdXOMSw)
 - Renna - [blog post title](https://hickory-trombone-b22.notion.site/week6-30d1841bc7a1801a80e9dd8d6227cb1b?pvs=74), [p5 sketch title](https://editor.p5js.org/yz10444/sketches/PLT-XwpFH)
 - Xueyu Li - [blog](https://www.notion.so/xueyuli/Assignment-06-3198c08bfd9e80e3ad6fc122b14f3f31)
+- Julia Qi- [sketch](https://editor.p5js.org/JuliaQi/sketches/adqElrJ-z)
 
