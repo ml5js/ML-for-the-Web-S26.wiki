@@ -11,3 +11,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Raven Chen - [sketch](https://editor.p5js.org/Raven2950/sketches/Ub0w5TWTr)
 - Bryan Wen - [RPS](https://www.notion.so/Assignment-6-31bc2fae2feb801d9911fae2a81c9c3f?source=copy_link)
 - Ian - [Blog](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/03/06/week-6/), [p5](https://editor.p5js.org/ian5212/sketches/xAIdXOMSw)
+- Renna - [blog post title](https://hickory-trombone-b22.notion.site/week6-30d1841bc7a1801a80e9dd8d6227cb1b?pvs=74), [p5 sketch title](https://editor.p5js.org/yz10444/sketches/PLT-XwpFH)
+
