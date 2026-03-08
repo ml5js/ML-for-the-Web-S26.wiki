@@ -9,3 +9,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 
 - Jean Jules Irakoze -[Blog Post](https://www.notion.so/Assignment-7-2f18e46e9fdc8180b118e9bc8ed02d90?source=copy_link), [P5 sketch](https://editor.p5js.org/mirakozejules/sketches/arYA_swwL)
+- [Olivia Qiu](https://app.milanote.com/1VZgW61E4wSB9T/week7?p=cQ9Zu1Y7Kwz), [sketch](https://editor.p5js.org/rq2032/sketches/e1uy9TbpO)
