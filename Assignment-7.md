@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Ian Askie - [blog](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/03/13/mlftw-week-7/), [p5 sketch](https://editor.p5js.org/ian5212/sketches/pyJlBducs)
 - Xueyu - [blog](https://www.notion.so/xueyuli/Assignment07-3208c08bfd9e80a48a1df8ffa748e956),[Sketch](https://www.notion.so/xueyuli/Assignment07-3208c08bfd9e80a48a1df8ffa748e956)
 - Julia Qi - [sketch](https://editor.p5js.org/JuliaQi/sketches/wJLbUpu5j)
+- Raven - [sketch](https://editor.p5js.org/Raven2950/sketches/AM2Y9KDpa)
