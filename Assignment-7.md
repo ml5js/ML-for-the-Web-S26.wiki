@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Ivan Abogado, [blog](https://magnificent-thrush-e21.notion.site/Assignment-CNN-322af22aea588076a9e7edd06f20bdb8); [sketch](https://editor.p5js.org/giav2030/sketches/2NLca2g9c)
 - Zhaoquan Zheng - [blog](https://www.notion.so/Week7-31cd452073bc80d799a4fdbd1403440b?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/47ONiGu3m)
 - Ian Askie - [blog](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/03/13/mlftw-week-7/), [p5 sketch](https://editor.p5js.org/ian5212/sketches/pyJlBducs)
+- Xueyu - [blog](https://www.notion.so/xueyuli/Assignment07-3208c08bfd9e80a48a1df8ffa748e956)
