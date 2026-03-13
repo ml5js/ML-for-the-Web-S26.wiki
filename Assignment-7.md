@@ -11,4 +11,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Jean Jules Irakoze -[Blog Post](https://www.notion.so/Assignment-7-2f18e46e9fdc8180b118e9bc8ed02d90?source=copy_link), [P5 sketch](https://editor.p5js.org/mirakozejules/sketches/arYA_swwL)
 - Olivia Qiu, [Blog](https://app.milanote.com/1VZgW61E4wSB9T/week7?p=cQ9Zu1Y7Kwz), [sketch](https://editor.p5js.org/rq2032/sketches/e1uy9TbpO)
 - Bryan Wen, [Blog](https://www.notion.so/it-is-fanTASTIC-322c2fae2feb803cbe1bf01f350dc9c3?source=copy_link), [sketch](https://fantastic-eight.vercel.app)
-- Bolong Xi, [Blog](),[Sketch](https://editor.p5js.org/bx2255/sketches/UX687SoNw)
+- Bolong Xi, [Blog](https://editor.p5js.org/bx2255/sketches/UX687SoNw),[Sketch](https://editor.p5js.org/bx2255/sketches/UX687SoNw)
