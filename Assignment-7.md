@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Xueyu - [blog](https://www.notion.so/xueyuli/Assignment07-3208c08bfd9e80a48a1df8ffa748e956),[Sketch](https://www.notion.so/xueyuli/Assignment07-3208c08bfd9e80a48a1df8ffa748e956)
 - Julia Qi - [sketch](https://editor.p5js.org/JuliaQi/sketches/wJLbUpu5j)
 - Raven - [sketch](https://editor.p5js.org/Raven2950/sketches/AM2Y9KDpa)
+- Renna Zhang - [blog post title](https://www.notion.so/week7-3221841bc7a18007befdc298b8e3b3e1), [CNN in numbers](https://editor.p5js.org/yz10444/sketches/n-UbKmds-)
