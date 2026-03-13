@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Olivia Qiu, [Blog](https://app.milanote.com/1VZgW61E4wSB9T/week7?p=cQ9Zu1Y7Kwz), [sketch](https://editor.p5js.org/rq2032/sketches/e1uy9TbpO)
 - Bryan Wen, [Blog](https://www.notion.so/it-is-fanTASTIC-322c2fae2feb803cbe1bf01f350dc9c3?source=copy_link), [sketch](https://fantastic-eight.vercel.app)
 - Bolong Xi, [Blog](https://www.notion.so/2026Spring-2846b4ba3466806aa688ca10bd8528ca?source=copy_link),[Sketch](https://editor.p5js.org/bx2255/sketches/bjE4cKgI6)
+- Ivan Abogado, [blog](https://magnificent-thrush-e21.notion.site/Assignment-CNN-322af22aea588076a9e7edd06f20bdb8); [sketch](https://editor.p5js.org/giav2030/sketches/2NLca2g9c)
