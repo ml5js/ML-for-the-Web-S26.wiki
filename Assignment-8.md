@@ -14,3 +14,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Raven Chen - [Sketch](https://editor.p5js.org/Raven2950/sketches/o2zwgagal)
 - Zhaoquan Zheng - [blog](https://www.notion.so/Week8-314d452073bc802cbe3de59e061f4eb8?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/zpYD5gBjp)
 - Bryan wen - [blog](https://github.com/lollapalooooooza/unmute), [Sketch](https://github.com/lollapalooooooza/unmute)
+- Renna - [week8](https://www.notion.so/week8-3301841bc7a180dfa277e7b394415e2b), [Realtime Word](https://huggingface.co/spaces/ShuaiBiRen/realtimeKa)
