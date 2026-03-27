@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Olivia Qiu - [Blog](https://app.milanote.com/1W4aZM1AwWO03i/week-8?p=cQ9Zu1Y7Kwz), [sketch ](https://editor.p5js.org/rq2032/sketches/eB760CsHB)
 - Bolong Xi - [Blog](https://www.chunshou.art/blog/03-27-2026),[sketch](https://editor.p5js.org/bx2255/sketches/jGh6zDUoW)
 - Raven Chen - [Sketch](https://editor.p5js.org/Raven2950/sketches/o2zwgagal)
+- Zhaoquan Zheng - [blog](https://www.notion.so/Week8-314d452073bc802cbe3de59e061f4eb8?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/zpYD5gBjp)
