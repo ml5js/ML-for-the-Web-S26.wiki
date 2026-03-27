@@ -10,3 +10,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Jean Jules Irakoze - [Sketch](https://editor.p5js.org/mirakozejules/sketches/BV3KxZR-z)
 - Olivia Qiu - [Blog](https://app.milanote.com/1W4aZM1AwWO03i/week-8?p=cQ9Zu1Y7Kwz), [sketch ](https://editor.p5js.org/rq2032/sketches/eB760CsHB)
+- Bolong Xi - [Blog](),[sketch](https://editor.p5js.org/bx2255/sketches/jGh6zDUoW)
