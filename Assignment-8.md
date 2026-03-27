@@ -16,4 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Bryan wen - [blog](https://github.com/lollapalooooooza/unmute), [Sketch](https://github.com/lollapalooooooza/unmute)
 - Renna - [week8](https://www.notion.so/week8-3301841bc7a180dfa277e7b394415e2b), [Realtime Word](https://huggingface.co/spaces/ShuaiBiRen/realtimeKa)
 - Ivan Abogado - [blog](https://magnificent-thrush-e21.notion.site/Assignment-Game-330af22aea588036b88ad5b68da743a2?pvs=74)[sketch](https://github.com/giav2030/giav2030.github.io-soundClassGame/actions/runs/23668959851)
-- Xueyu Li - [blog](https://xueyuli.notion.site/Assignment-32e8c08bfd9e80e893fdc83661b8063b)[sketch](https://xueyuli.notion.site/Assignment-32e8c08bfd9e80e893fdc83661b8063b)
+- Xueyu Li - [blog](https://xueyuli.notion.site/Assignment-32e8c08bfd9e80e893fdc83661b8063b)
