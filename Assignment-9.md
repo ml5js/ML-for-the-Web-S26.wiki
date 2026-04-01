@@ -8,3 +8,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 
 - Name - [blog post title](blog post url), [p5 sketch title](p5 sketch URL)
 - Olivia Qiu - [Blog](https://app.milanote.com/1W7C2Y1Sd0Lxf5/week-9?p=cQ9Zu1Y7Kwz), [sketch](https://editor.p5js.org/rq2032/sketches/LOzbw8pxb)
+- Renna - [llm API](https://hickory-trombone-b22.notion.site/WEEK8-3321841bc7a1809e9905f42ccb816d39?pvs=73), [social media](https://new-social-media-49e1b.web.app/index.html)
