@@ -12,3 +12,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Julia Qi - [blog](https://www.notion.so/Week9-3373423a5af380a3a003ebea52f2c3ea?source=copy_link), [sketch](https://editor.p5js.org/JuliaQi/sketches/vK8QfLvpb)
 - Bolong Xi - [Blog](https://www.notion.so/week4-homework-3033320cd651802ebfd3f6968f6dd8ae?source=copy_link)
 - Zhaoquan Zheng - [blog](https://www.notion.so/Week9-335d452073bc80b59d82d11a596488c7?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/EA4lqn6F4)
+- Ivan Abogado - [blog](https://magnificent-thrush-e21.notion.site/Assignment-AI-Vision-337af22aea58808d86e3f4bc7b9a8e6f), [sketch](https://giav2030.github.io/giav2030.github.io_AIVision/)
