@@ -11,6 +11,7 @@ Welcome to the ML-for-the-Web-S26 wiki!
 * [Assignment 7](Assignment-7)
 * [Assignment 8](Assignment-8)
 * [Assignment 9](Assignment-9)
+* [Assignment 10](Assignment-10)
 
 ## Final
 
