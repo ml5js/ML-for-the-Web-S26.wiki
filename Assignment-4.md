@@ -17,3 +17,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Ian Askie [Assignment 4](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/02/20/mlftw-week-4/), [p5](https://editor.p5js.org/ian5212/sketches/x1YjsUiVj)
 
 - Jean Jules Irakoze [Assignmest 4](https://www.notion.so/Assignment-4-2f18e46e9fdc816186d2ec3b90c6efc1?source=copy_link), [Sketch](https://editor.p5js.org/mirakozejules/sketches/KLSSKzs8I)
+
+- Michelle Xu [Assignment 4](https://michellexublog.notion.site/Assignment-4-33f69ee4a82d80a497d3d3d0d79435ee?source=copy_link)
