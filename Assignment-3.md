@@ -18,3 +18,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Ivan - [Assignment 3](https://www.notion.so/Assignment-3-306af22aea5880c58ebaecec6a1f1fd7?pvs=73)
 - Ian - [Assignment 3](https://wp.nyu.edu/tischschoolofthearts-ianitpblog/2026/02/13/mlftw-week-3/)
 - Wei - [Assignment 3 WIP](https://1drv.ms/f/c/6d3638f5c5e48938/IgBFeoEzKWk-T7D7NjRJX5KGAaSA26mJrAWPOhn7e_1Z5ew?e=wf1qNm)
+- Michelle - [Assignment 3 blog](https://www.notion.so/michellexublog/Assignment-3-33f69ee4a82d802cbc1fcede8cca7ded?source=copy_link)
