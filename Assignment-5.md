@@ -15,3 +15,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Zhaoquan Zheng - [Assignment 5](https://www.notion.so/Week5-310d452073bc8095b901c4e354f7dab8?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/wXlq0S5Hf)
 - Julia Qi - [Assignment 5](https://www.notion.so/Week5-3143423a5af380ff9851c5ce8e75640c?source=copy_link), [sketch](https://editor.p5js.org/JuliaQi/sketches/EFze1ASWm)
 - Xueyu Li - [Assignment 5](https://www.notion.so/xueyuli/Assignment05-30d8c08bfd9e8058939ff59a0a18b7c3), [sketch](https://www.notion.so/xueyuli/Assignment05-30d8c08bfd9e8058939ff59a0a18b7c3)
+- Michelle Xu [Assignment 5](https://michellexublog.notion.site/Assignment-5-34069ee4a82d80419edbe501b8c758a8?source=copy_link)
