@@ -15,4 +15,5 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Xueyu Li - [blog](https://www.notion.so/xueyuli/Assignment-06-3198c08bfd9e80e3ad6fc122b14f3f31)
 - Julia Qi- [sketch](https://editor.p5js.org/JuliaQi/sketches/adqElrJ-z)
 - Zhaoquan Zheng - [blog](https://www.notion.so/Week6-316d452073bc8093a215f9322ef6045e?source=copy_link), [p5 sketch](https://editor.p5js.org/ZhaoquanZheng/sketches/ZZ9Thba0L)
+- Michelle Xu - [Assignment 6](https://michellexublog.notion.site/Assignment-6-34069ee4a82d8021b31ad3388e727bde?source=copy_link)
 
