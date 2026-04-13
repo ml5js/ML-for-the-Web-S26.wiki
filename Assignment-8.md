@@ -17,3 +17,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Renna - [week8](https://www.notion.so/week8-3301841bc7a180dfa277e7b394415e2b), [Realtime Word](https://huggingface.co/spaces/ShuaiBiRen/realtimeKa)
 - Ivan Abogado - [blog](https://magnificent-thrush-e21.notion.site/Assignment-Game-330af22aea588036b88ad5b68da743a2?pvs=74), [sketch](https://giav2030.github.io/giav2030.github.io-soundClassGame/)
 - Xueyu Li - [blog](https://xueyuli.notion.site/Assignment-32e8c08bfd9e80e893fdc83661b8063b)
+-Michelle Xu -[Assignment 8](https://michellexublog.notion.site/Assignment-8-34169ee4a82d8045a183d474a73c4d04?source=copy_link)
