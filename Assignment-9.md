@@ -16,4 +16,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Bryan Wen - [echoNest](https://echo-gamma-orpin.vercel.app/)
 - Jean Jules Irakoze - [Sketch](https://editor.p5js.org/mirakozejules/sketches/kbWd9cEZy), [Blog](https://www.notion.so/Assignment-9-2f18e46e9fdc817289ede912d3a24be8?source=copy_link)
 - Xueyu Li - [blog](https://www.notion.so/xueyuli/Assignment-3358c08bfd9e809895bfc513586e705b)
-
+- Michelle Xu - [Assignment 9](https://michellexublog.notion.site/Assignment-9-34169ee4a82d809abd52eded1b50ef21?source=copy_link)
