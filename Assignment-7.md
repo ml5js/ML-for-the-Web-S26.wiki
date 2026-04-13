@@ -19,3 +19,4 @@ _(Please note you are welcome to post under a pseudonym and/or password protect 
 - Julia Qi - [sketch](https://editor.p5js.org/JuliaQi/sketches/wJLbUpu5j)
 - Raven - [sketch](https://editor.p5js.org/Raven2950/sketches/AM2Y9KDpa)
 - Renna Zhang - [blog post title](https://www.notion.so/week7-3221841bc7a18007befdc298b8e3b3e1), [CNN in numbers](https://editor.p5js.org/yz10444/sketches/n-UbKmds-)
+- Michelle Xu - [Assignment 7](https://michellexublog.notion.site/Assignment-7-34069ee4a82d80d2a7c5f279dc66faf1?source=copy_link)
