@@ -5,3 +5,4 @@
 
 - Name -- [blog title](post url), [slides title](slides URL)
 - Bryan Wen -- [Doti](https://gamma.app/docs/A-Multi-Agent-Framework-for-Short-Film-Production-2fh4lk6ktbhe1iy)
+- Ivan Abogado -- [blog](https://magnificent-thrush-e21.notion.site/Final-Project-Proposal-344af22aea588078906ce20726a4e6ad?pvs=74), [slides](https://drive.google.com/file/d/1lne9SBb98L619HVgxpfHSO-rzYNL-ZY_/view?usp=drive_link)
