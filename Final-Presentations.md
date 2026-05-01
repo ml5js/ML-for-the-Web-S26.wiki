@@ -15,4 +15,4 @@ Renna-[Blog](https://www.notion.so/Final-documentation-3531841bc7a1807ea70af85b9
 Zhaoquan - [Blog](https://gamma.app/docs/Feline-Oracle-wndit3bli07uilx)
 
 Break for 5 mins
-
+Shuoyue - [Blog}(https://www.notion.so/ML-for-the-Web-Final-Work-3534eff2790180c0b224e5aed6858371?source=copy_link)
