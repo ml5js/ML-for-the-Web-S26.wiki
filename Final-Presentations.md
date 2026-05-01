@@ -16,4 +16,4 @@ Zhaoquan-[Blog](https://gamma.app/docs/Feline-Oracle-wndit3bli07uilx)
 
 Break for 5 mins
 
-Shuoyue - [Blog}(https://www.notion.so/ML-for-the-Web-Final-Work-3534eff2790180c0b224e5aed6858371?source=copy_link)
+Shuoyue - [Blog](https://www.notion.so/ML-for-the-Web-Final-Work-3534eff2790180c0b224e5aed6858371?source=copy_link)
