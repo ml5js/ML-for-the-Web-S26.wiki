@@ -1,3 +1,5 @@
+6:05
+
 Ivan - [blog](https://magnificent-thrush-e21.notion.site/FINAL-353af22aea5880f88a9cdab4a8bf9fb8)
 
 Olivia - [Blog](https://app.milanote.com/1Wgqvq1KC6pp25/final?p=cQ9Zu1Y7Kwz)
@@ -11,3 +13,6 @@ Julia - [Blog](https://www.notion.so/Final-Work-3533423a5af380168dd0fd47da9a4d09
 Renna-[Blog](https://www.notion.so/Final-documentation-3531841bc7a1807ea70af85b9d8b3db6)
 
 Zhaoquan - [Blog](https://gamma.app/docs/Feline-Oracle-wndit3bli07uilx)
+
+Break for 5 mins
+
