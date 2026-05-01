@@ -25,3 +25,5 @@ Xueyu - [Blog](https://www.notion.so/xueyuli/Final-3528c08bfd9e80eba3b5f23a122aa
 Ian - [Presentation](https://docs.google.com/presentation/d/1YRiNV6w6_pS6kWImQjRCvcRxXNTCKKDzwg9QlMWhHQA/edit?usp=sharing)
 
 Bryan Wen - [xDots]
+
+Bolong Xi - [Presentation](https://drive.google.com/drive/folders/1oz2jNbA2KR4cE5Ui3w4v47C1f1Z413Nw)
