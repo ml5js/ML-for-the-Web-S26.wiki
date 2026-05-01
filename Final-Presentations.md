@@ -12,7 +12,7 @@ Julia - [Blog](https://www.notion.so/Final-Work-3533423a5af380168dd0fd47da9a4d09
 
 Renna-[Blog](https://www.notion.so/Final-documentation-3531841bc7a1807ea70af85b9d8b3db6)
 
-Zhaoquan - [Blog](https://gamma.app/docs/Feline-Oracle-wndit3bli07uilx)
+Zhaoquan-[Blog](https://gamma.app/docs/Feline-Oracle-wndit3bli07uilx)
 
 Break for 5 mins
 
