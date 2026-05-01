@@ -21,3 +21,5 @@ Break for 5 mins
 Shuoyue - [Blog](https://www.notion.so/ML-for-the-Web-Final-Work-3534eff2790180c0b224e5aed6858371?source=copy_link)
 
 Xueyu - [Blog](https://www.notion.so/xueyuli/Final-3528c08bfd9e80eba3b5f23a122aac7a)
+
+Ian - [Presentation] (https://docs.google.com/presentation/d/1YRiNV6w6_pS6kWImQjRCvcRxXNTCKKDzwg9QlMWhHQA/edit?usp=sharing)
