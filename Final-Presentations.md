@@ -14,6 +14,8 @@ Break for 5 mins --------------
 
 Julia - [Blog](https://www.notion.so/Final-Work-3533423a5af380168dd0fd47da9a4d09?source=copy_link)
 
+Bolong Xi - [Presentation](https://drive.google.com/drive/folders/1oz2jNbA2KR4cE5Ui3w4v47C1f1Z413Nw)
+
 Renna-[Blog](https://www.notion.so/Final-documentation-3531841bc7a1807ea70af85b9d8b3db6)
 
 Zhaoquan-[Blog](https://gamma.app/docs/Feline-Oracle-wndit3bli07uilx)
@@ -26,4 +28,3 @@ Ian - [Presentation](https://docs.google.com/presentation/d/1YRiNV6w6_pS6kWImQjR
 
 Bryan Wen - [xDots]
 
-Bolong Xi - [Presentation](https://drive.google.com/drive/folders/1oz2jNbA2KR4cE5Ui3w4v47C1f1Z413Nw)
