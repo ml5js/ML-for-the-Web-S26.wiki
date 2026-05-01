@@ -1,5 +1,7 @@
 6:05
 
+Michelle - [presentation](https://www.figma.com/deck/10RIguZhUWWISCK9NkTvrs/Michelle-AI?node-id=1-560&viewport=155%2C-27%2C0.41&t=WIIgxjTRSCEZCtIS-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
+
 Ivan - [blog](https://magnificent-thrush-e21.notion.site/FINAL-353af22aea5880f88a9cdab4a8bf9fb8)
 
 Olivia - [Blog](https://app.milanote.com/1Wgqvq1KC6pp25/final?p=cQ9Zu1Y7Kwz)
