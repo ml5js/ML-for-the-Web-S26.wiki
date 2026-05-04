@@ -28,4 +28,8 @@ Ian - [Presentation](https://docs.google.com/presentation/d/1YRiNV6w6_pS6kWImQjR
 
 Bryan Wen - [xDots]
 
-Wei - [Gradio temp link](https://acbdffc32411d9e783.gradio.live)
+Wei 
+- [Gradio temp link](https://acbdffc32411d9e783.gradio.live)
+- [research note from past weeks](https://1drv.ms/f/c/6d3638f5c5e48938/IgBFeoEzKWk-T7D7NjRJX5KGAaSA26mJrAWPOhn7e_1Z5ew?e=gOYPXZ)
+- [demo video](?)
+
